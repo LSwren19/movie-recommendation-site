@@ -14,6 +14,39 @@ set_site_information(
 hide_debug_information()
 set_website_framed(False)
 
+add_website_css("""
+.current-selection {
+    background-color: #e8f0fa;
+    border: 2px solid #315d91;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.option-section {
+    background-color: #f4f4f4;
+    border: 2px solid #cccccc;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.option-section button {
+    margin: 8px;
+}
+
+.next-section {
+    background-color: #e8f0fa;
+    border: 2px solid #315d91;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 30px;
+    text-align: center;
+}
+""")
+
 @dataclass
 class Movie:
     '''
@@ -157,16 +190,32 @@ def select_genre(state: State, genre: str = '')-> Page:
         state.genre = genre
     return Page(state, [
         Header("Select a Genre"),
-        "Current selection: " + state.genre,
-        Button("Comedy", "select_genre",
-               [Argument("genre", "Comedy")]),
-        Button("Horror", "select_genre",
-               [Argument("genre", "Horror")]),
-        Button("Action", "select_genre",
-               [Argument("genre", "Action")]),
-        Button("Fantasy", "select_genre",
-               [Argument("genre", "Fantasy")]),
-        Button("Select Length", "select_length"),
+
+        Div([
+            Header("Current Selection", 3),
+            "Current selection: " + state.genre
+        ], classes="current-selection"),
+
+        Div([
+            Header("Choose a Genre", 3),
+
+            Button("Comedy", "select_genre",
+                   [Argument("genre", "Comedy")]),
+
+            Button("Horror", "select_genre",
+                   [Argument("genre", "Horror")]),
+
+            Button("Action", "select_genre",
+                   [Argument("genre", "Action")]),
+
+            Button("Fantasy", "select_genre",
+                   [Argument("genre", "Fantasy")])
+
+        ], classes="option-section"),
+
+        Div([
+            Button("Select Length", "select_length")
+        ], classes="next-section")
     ])
 
 assert_equal(select_genre(State("", 1, "2020s", []), "Comedy").state.genre, "Comedy")
