@@ -234,14 +234,29 @@ def select_length(state: State, length: int = 0) -> Page:
         state.movie_length = length
     return Page(state, [
         Header("Select a Length"),
-        "Current selection: " + str(state.movie_length),
-        Button("Under 90 Minutes", "select_length",
-               [Argument("length", 1)]),
-        Button("90-120 Minutes", "select_length",
-               [Argument("length", 2)]),
-        Button("Over 120 Minutes", "select_length",
-               [Argument("length", 3)]),
-        Button ("Select Era", "select_era"),
+
+        Div([
+            Header("Current Selection", 3),
+            "Current selection: " + str(state.movie_length)
+        ], classes="current-selection"),
+
+        Div([
+            Header("Choose a Movie Length", 3),
+
+            Button("Under 90 Minutes", "select_length",
+                   [Argument("length", 1)]),
+
+            Button("90-120 Minutes", "select_length",
+                   [Argument("length", 2)]),
+
+            Button("Over 120 Minutes", "select_length",
+                   [Argument("length", 3)])
+
+        ], classes="option-section"),
+
+        Div([
+            Button("Select Era", "select_era")
+        ], classes="next-section")
     ])
 
 assert_equal(select_length(State("Comedy", 0, "2020s", []), 1).state.movie_length, 1)
@@ -260,17 +275,34 @@ def select_era(state: State, era: str = '') -> Page:
         state.movie_era = era
     return Page(state, [
         Header("Select an Era"),
-        "Current selection: " + state.movie_era,
-        Button("90s", "select_era",
-               [Argument("era", "1990s")]),
-        Button("00s", "select_era",
-               [Argument("era", "2000s")]),
-        Button("10s", "select_era",
-               [Argument("era", "2010s")]),
-        Button("20s", "select_era",
-               [Argument("era", "2020s")]),
-        Button ("Get Recommendations", "get_recommendations"),
+
+        Div([
+            Header("Current Selection", 3),
+            "Current selection: " + state.movie_era
+        ], classes="current-selection"),
+
+        Div([
+            Header("Choose a Movie Era", 3),
+
+            Button("90s", "select_era",
+                   [Argument("era", "1990s")]),
+
+            Button("00s", "select_era",
+                   [Argument("era", "2000s")]),
+
+            Button("10s", "select_era",
+                   [Argument("era", "2010s")]),
+
+            Button("20s", "select_era",
+                   [Argument("era", "2020s")])
+
+        ], classes="option-section"),
+
+        Div([
+            Button("Get Recommendations", "get_recommendations")
+        ], classes="next-section")
     ])
+
 
 assert_equal(select_era(State("Comedy", 1, "", []), "2020s").state.movie_era, "2020s")
 assert_equal(select_era(State("Horror", 2, "", []), "2010s").state.movie_era, "2010s")
