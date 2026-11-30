@@ -79,21 +79,33 @@ MOVIES = [
     Movie("The Muppet Christmas Carol", "Comedy", 85, "1990s"),
     Movie("Clueless", "Comedy", 97, "1990s"),
     Movie("Mrs. Doubtfire", "Comedy", 128, "1990s"),
+    Movie("Office Space", "Comedy", 89, "1990s"),
+    Movie("Groundhog Day", "Comedy", 101, "1990s"),
+    Movie("As Good as It Gets", "Comedy", 139, "1990s"),
 
     # 2000s
     Movie("Borat", "Comedy", 84, "2000s"),
     Movie("Mean Girls", "Comedy", 97, "2000s"),
     Movie("Knocked Up", "Comedy", 133, "2000s"),
+    Movie("Kung Pow: Enter the Fist", "Comedy", 81, "2000s"),
+    Movie("School of Rock", "Comedy", 109, "2000s"),
+    Movie("Funny People", "Comedy", 146, "2000s"),
     
     # 2010s
     Movie("The Lego Movie", "Comedy", 100, "2010s"),
     Movie("Popstar: Never Stop Never Stopping", "Comedy", 87, "2010s"),
     Movie("The Wolf of Wall Street", "Comedy", 180, "2010s"),
+    Movie("What We Do in the Shadows", "Comedy", 86, "2010s"),
+    Movie("The Nice Guys", "Comedy", 116, "2010s"),
+    Movie("The Big Short", "Comedy", 130, "2010s"),
 
     # 2020s
     Movie("Barbie", "Comedy", 114, "2020s"),
     Movie("Bad Trip", "Comedy", 84, "2020s"),
     Movie("Everything Everywhere All at Once", "Comedy", 139, "2020s"),
+    Movie("Rye Lane", "Comedy", 82, "2020s"),
+    Movie("Palm Springs", "Comedy", 90, "2020s"),
+    Movie("Don't Look Up", "Comedy", 138, "2020s"),
 
     # HORROR
 
@@ -101,20 +113,33 @@ MOVIES = [
     Movie("Scream", "Horror", 111, "1990s"),
     Movie("The Ninth Gate", "Horror", 133, "1990s"),
     Movie("The Blair Witch Project", "Horror", 78, "1990s"),
+    Movie("The Addiction", "Horror", 82, "1990s"),
+    Movie("Candyman", "Horror", 99, "1990s"),
+    Movie("Bram Stoker's Dracula", "Horror", 128, "1990s"),
 
     # 2000s
     Movie("The Mist", "Horror", 126, "2000s"),
     Movie("Saw", "Horror", 103, "2000s"),
     Movie("Paranormal Activity", "Horror", 86, "2000s"),
+    Movie("Dead Silence", "Horror", 89, "2000s"),
+    Movie("The Ring", "Horror", 115, "2000s"),
+    Movie("The Exorcism of Emily Rose", "Horror", 122, "2000s"),
+    
     # 2010s
     Movie("Get Out", "Horror", 104, "2010s"),
     Movie("Hush", "Horror", 87, "2010s"),
     Movie("It", "Horror", 135, "2010s"),
+    Movie("Lights Out", "Horror", 81, "2010s"),
+    Movie("The Conjuring", "Horror", 112, "2010s"),
+    Movie("The Wailing", "Horror", 156, "2010s"),
 
     # 2020s
     Movie("Nosferatu", "Horror", 133, "2020s"),
     Movie("Host", "Horror", 65, "2020s"),
     Movie("The Black Phone", "Horror", 103, "2020s"),
+    Movie("Censor", "Horror", 84, "2020s"),
+    Movie("Barbarian", "Horror", 102, "2020s"),
+    Movie("The Substance", "Horror", 141, "2020s"),
 
     # ACTION
 
@@ -122,21 +147,33 @@ MOVIES = [
     Movie("Showdown in Little Tokyo", "Action", 79, "1990s"),
     Movie("The Matrix", "Action", 136, "1990s"),
     Movie("Speed", "Action", 116, "1990s"),
+    Movie("Universal Soldier: The Return", "Action", 83, "1990s"),
+    Movie("Timecop", "Action", 99, "1990s"),
+    Movie("The Rock", "Action", 136, "1990s"),
 
     # 2000s
     Movie("The Bourne Identity", "Action", 119, "2000s"),
     Movie("District 13", "Action", 81, "2000s"),
     Movie("The Dark Knight", "Action", 152, "2000s"),
+    Movie("Crank", "Action", 88, "2000s"),
+    Movie("Taken", "Action", 94, "2000s"),
+    Movie("The Last Samurai", "Action", 154, "2000s"),
 
     # 2010s
     Movie("John Wick", "Action", 101, "2010s"),
     Movie("Free Fire", "Action", 89, "2010s"),
     Movie("Avengers: Endgame", "Action", 181, "2010s"),
+    Movie("The Belko Experiment", "Action", 89, "2010s"),
+    Movie("Baby Driver", "Action", 113, "2010s"),
+    Movie("Mission: Impossible - Fallout", "Action", 147, "2010s"),
 
     # 2020s
     Movie("Nobody", "Action", 92, "2020s"),
     Movie("Top Gun: Maverick", "Action", 130, "2020s"),
     Movie("Zero", "Action", 82, "2020s"),
+    Movie("Nobody 2", "Action", 89, "2020s"),
+    Movie("The Killer", "Action", 118, "2020s"),
+    Movie("The Shadow Strays", "Action", 144, "2020s"),
 
     # FANTASY
 
@@ -144,21 +181,33 @@ MOVIES = [
     Movie("The Nightmare Before Christmas", "Fantasy", 76, "1990s"),
     Movie("Jumanji", "Fantasy", 104, "1990s"),
     Movie("The Green Mile", "Fantasy", 189, "1990s"),
+    Movie("The Pagemaster", "Fantasy", 80, "1990s"),
+    Movie("Matilda", "Fantasy", 98, "1990s"),
+    Movie("The Mummy", "Fantasy", 124, "1990s"),
 
     # 2000s
     Movie("The Chronicles of Narnia", "Fantasy", 143, "2000s"),
     Movie("Coraline", "Fantasy", 100, "2000s"),
     Movie("Cinderella III: A Twist in Time", "Fantasy", 74, "2000s"),
+    Movie("The Cat Returns", "Fantasy", 75, "2000s"),
+    Movie("The Spiderwick Chronicles", "Fantasy", 96, "2000s"),
+    Movie("Stardust", "Fantasy", 127, "2000s"),
 
     # 2010s
     Movie("The BFG", "Fantasy", 117, "2010s"),
     Movie("The Shape of Water", "Fantasy", 123, "2010s"),
     Movie("Frankenweenie", "Fantasy", 87, "2010s"),
+    Movie("The Snow Queen", "Fantasy", 80, "2010s"),
+    Movie("The Book of Life", "Fantasy", 95, "2010s"),
+    Movie("The Hobbit: An Unexpected Journey", "Fantasy", 169, "2010s"),
 
     # 2020s
     Movie("The Sea Beast", "Fantasy", 115, "2020s"),
     Movie("Shadow in the Cloud", "Fantasy", 83, "2020s"),
-    Movie("The Green Knight", "Fantasy", 130, "2020s")
+    Movie("The Green Knight", "Fantasy", 130, "2020s"),
+    Movie("The Tiger's Apprentice", "Fantasy", 84, "2020s"),
+    Movie("The Magician's Elephant", "Fantasy", 99, "2020s"),
+    Movie("Poor Things", "Fantasy", 141, "2020s"),
 ]
 
 @route
